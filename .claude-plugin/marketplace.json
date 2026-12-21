@@ -1,0 +1,14 @@
+{
+  "name": "withremy",
+  "description": "Remy's plugin for Claude Code: design sessions, review rounds and handoffs from your coding agent.",
+  "owner": {
+    "name": "Remy"
+  },
+  "plugins": [
+    {
+      "name": "remy",
+      "source": "./",
+      "description": "Turn a brief into app, website and brand designs. Remy asks clarifying questions, produces design rounds you review and comment on, then hands off the chosen designs to your coding agent."
+    }
+  ]
+}

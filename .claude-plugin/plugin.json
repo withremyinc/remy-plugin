@@ -1,0 +1,19 @@
+{
+  "name": "remy",
+  "displayName": "Remy",
+  "version": "1.0.0",
+  "description": "Turn a brief into app, website and brand designs. Remy asks clarifying questions, produces design rounds you review and comment on, then hands off the chosen designs to your coding agent.",
+  "author": {
+    "name": "Remy",
+    "url": "https://withremy.com"
+  },
+  "homepage": "https://withremy.com/docs/mcp",
+  "repository": "https://github.com/withremyinc/remy-plugin",
+  "license": "MIT",
+  "keywords": ["design", "ui", "mockups", "brand", "handoff"],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://withremy.com/docs/mcp",
+  "supportUrl": "https://withremy.com/docs/mcp#support",
+  "privacyPolicyUrl": "https://withremy.com/privacy",
+  "termsOfServiceUrl": "https://withremy.com/terms"
+}

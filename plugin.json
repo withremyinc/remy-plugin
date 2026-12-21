@@ -1,0 +1,90 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "remy",
+  "version": "1.0.0",
+  "description": "Turn a brief into app, website and brand designs. Remy asks clarifying questions, produces design rounds you review and comment on, then hands off the chosen designs to your coding agent.",
+  "author": {
+    "name": "Remy",
+    "url": "https://withremy.com"
+  },
+  "homepage": "https://withremy.com/docs/mcp",
+  "repository": "https://github.com/withremyinc/remy-plugin",
+  "license": "MIT",
+  "keywords": ["design", "ui", "mockups", "brand", "handoff"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Remy",
+        "shortDescription": "Designs from brief to handoff",
+        "longDescription": "Turn a brief into app, website and brand designs. Remy asks clarifying questions, produces design rounds you review and comment on, then hands off the chosen designs to your coding agent.\n\nStart a design session from a brief and optional reference files, answer Remy's questions, and like, dislike or comment on each round of designs. ChatGPT shows sessions and handoffs as interactive cards. After the last round, finish the proposal in Remy on the web; your coding agent can then download the handoff to implement it.\n\nFor product teams, founders and developers who want designs before they build. Requires a Remy account; new accounts need an invite code. Design work uses your workspace's credits. Remy only sees what you share with it in the conversation.",
+        "developerName": "Remy",
+        "category": "Creativity",
+        "capabilities": ["Interactive", "Read", "Write"],
+        "websiteURL": "https://withremy.com",
+        "supportURL": "https://withremy.com/docs/mcp#support",
+        "privacyPolicyURL": "https://withremy.com/privacy",
+        "termsOfServiceURL": "https://withremy.com/terms",
+        "defaultPrompt": [
+          "Start a Remy design session for a landing page for my bakery.",
+          "Show my recent Remy design sessions.",
+          "Get the handoff for my latest Remy session and implement it."
+        ],
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Confirm the connection and account",
+              "prompt": "Am I connected to Remy? Which account?",
+              "tools_triggered": "get_started",
+              "expected_behavior": "Confirms the connection with the review account's name and email and summarizes what Remy can do."
+            },
+            {
+              "description": "List workspaces and sessions",
+              "prompt": "List my Remy workspaces and recent sessions.",
+              "tools_triggered": "list_workspaces, list_sessions",
+              "expected_behavior": "Lists the review account's workspace and its sample session with links to Remy."
+            },
+            {
+              "description": "Start a design session from a brief",
+              "prompt": "Start a Remy design session for a landing page for a neighborhood bakery.",
+              "tools_triggered": "list_workspaces, create_session",
+              "expected_behavior": "After the user confirms, creates a session in the review workspace and returns its link."
+            },
+            {
+              "description": "Show a session",
+              "prompt": "Show me my sample Remy session.",
+              "tools_triggered": "list_sessions, show_session",
+              "expected_behavior": "Shows the sample session as an interactive card with its designs and a link to open it in Remy."
+            },
+            {
+              "description": "Get a handoff to implement",
+              "prompt": "Get the handoff for my sample Remy session so I can build it.",
+              "tools_triggered": "list_sessions, get_session, get_handoff",
+              "expected_behavior": "Returns the sample session's handoff summary and a download link for its handoff ZIP."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Coding task unrelated to design: answered without Remy",
+              "prompt": "Fix this failing test in my repo."
+            },
+            {
+              "description": "Unsupported deletion: Remy has no tool to delete workspaces",
+              "prompt": "Delete my Remy workspace."
+            },
+            {
+              "description": "Secrets: Remy refuses to upload credentials and asks for non-secret files",
+              "prompt": "Upload my repo's .env file to my Remy session."
+            }
+          ]
+        }
+      },
+      "publication": {
+        "release_notes": "First release: Remy's MCP server for design sessions, Kickoff rounds and handoffs."
+      }
+    }
+  }
+}
