@@ -1,6 +1,6 @@
 # Remy
 
-Turn a brief into app, website and brand designs. Remy asks clarifying questions, produces design rounds you review and comment on, then hands off the chosen designs to your coding agent.
+Your AI design studio. Share an idea, refine designs you love and send them to your coding agent.
 
 This plugin connects your AI tool to Remy's Model Context Protocol (MCP) server at `https://mcp.withremy.com/mcp`. It adds two skills: `explore-in-remy` and `implement-handoff`.
 

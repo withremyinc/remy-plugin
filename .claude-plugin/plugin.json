@@ -1,8 +1,8 @@
 {
   "name": "remy",
   "displayName": "Remy",
-  "version": "1.0.0",
-  "description": "Turn a brief into app, website and brand designs. Remy asks clarifying questions, produces design rounds you review and comment on, then hands off the chosen designs to your coding agent.",
+  "version": "1.0.1",
+  "description": "Your AI design studio. Share an idea, refine designs you love and send them to your coding agent.",
   "author": {
     "name": "Remy",
     "url": "https://withremy.com"

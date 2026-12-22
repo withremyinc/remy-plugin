@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "remy",
-  "version": "1.0.0",
-  "description": "Turn a brief into app, website and brand designs. Remy asks clarifying questions, produces design rounds you review and comment on, then hands off the chosen designs to your coding agent.",
+  "version": "1.0.1",
+  "description": "Your AI design studio. Share an idea, refine designs you love and send them to your coding agent.",
   "author": {
     "name": "Remy",
     "url": "https://withremy.com"
@@ -15,8 +15,8 @@
     "com.openai": {
       "interface": {
         "displayName": "Remy",
-        "shortDescription": "Designs from brief to handoff",
-        "longDescription": "Turn a brief into app, website and brand designs. Remy asks clarifying questions, produces design rounds you review and comment on, then hands off the chosen designs to your coding agent.\n\nStart a design session from a brief and optional reference files, answer Remy's questions, and like, dislike or comment on each round of designs. ChatGPT shows sessions and handoffs as interactive cards. After the last round, finish the proposal in Remy on the web; your coding agent can then download the handoff to implement it.\n\nFor product teams, founders and developers who want designs before they build. Requires a Remy account; new accounts need an invite code. Design work uses your workspace's credits. Remy only sees what you share with it in the conversation.",
+        "shortDescription": "Your AI design studio",
+        "longDescription": "Your AI design studio. Share an idea, refine designs you love and send them to your coding agent.\n\nStart a design session from a brief and optional reference files, answer Remy's questions, and like, dislike or comment on each round of designs. ChatGPT shows sessions and handoffs as interactive cards. After the last round, finish the proposal in Remy on the web; your coding agent can then download the handoff to implement it.\n\nFor product teams, founders and developers who want designs before they build. Requires a Remy account; new accounts need an invite code. Design work uses your workspace's credits. Remy only sees what you share with it in the conversation.",
         "developerName": "Remy",
         "category": "Creativity",
         "capabilities": ["Interactive", "Read", "Write"],
@@ -83,7 +83,7 @@
         }
       },
       "publication": {
-        "release_notes": "First release: Remy's MCP server for design sessions, Kickoff rounds and handoffs."
+        "release_notes": "Updated the listing description."
       }
     }
   }
